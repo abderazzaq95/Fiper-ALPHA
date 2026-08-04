@@ -1,0 +1,19 @@
+# Env
+.env
+.env*.local
+
+# Python (services/quant-api)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local QA artifacts
+screenshots/

@@ -1,0 +1,96 @@
+{
+  "meta": { "title": "Fiper Alpha — Market Intelligence, Decoded" },
+  "nav": { "features": "Features", "how": "How it works", "pricing": "Pricing", "faq": "FAQ", "dashboard": "Live Dashboard", "cta": "Get Early Access" },
+  "hero": {
+    "eyebrow": "FIPER ALPHA / MARKET INTELLIGENCE",
+    "title_1": "The tape doesn't",
+    "title_2": "explain itself.",
+    "title_3": "We do.",
+    "subtitle": "Fiper Alpha reads the news, the flows, and the calendar before the candle moves — and tells you what it means in plain language. No economics degree required.",
+    "cta_primary": "Get Early Access",
+    "cta_secondary": "See the live dashboard",
+    "ticker_label": "LIVE SAMPLE FEED"
+  },
+  "problem": {
+    "eyebrow": "THE PROBLEM",
+    "title": "Raw data isn't an edge.",
+    "before_label": "WITHOUT FIPER ALPHA",
+    "before_items": ["47 open tabs of headlines", "A calendar full of acronyms", "Signals with no reasoning", "Reacting after the move already happened"],
+    "after_label": "WITH FIPER ALPHA",
+    "after_items": ["One line: bullish, bearish, or neutral — and why", "Every event, ranked by what actually matters", "Reasoning you can check, not a black box", "Positioned before the crowd catches on"]
+  },
+  "news": {
+    "eyebrow": "LIVE, SCORED, EXPLAINED",
+    "title": "Every headline, translated into a trade bias",
+    "subtitle": "Fiper Alpha's engine reads incoming news the moment it lands and scores it for impact, sentiment, and directional bias — in one sentence a human can actually use.",
+    "loading": "Loading live sample headlines…",
+    "impact": "Impact",
+    "bias": "Bias"
+  },
+  "how": {
+    "eyebrow": "HOW IT WORKS",
+    "title": "From raw noise to a clean call — in three steps",
+    "step1_title": "01 / Ingest",
+    "step1_body": "We pull in market-moving headlines, macro releases, and price action across your watchlist, continuously.",
+    "step2_title": "02 / Interpret",
+    "step2_body": "Our AI engine weighs each event against current positioning and historical reaction patterns — no keyword matching, actual reasoning.",
+    "step3_title": "03 / Instruct",
+    "step3_body": "You get a plain-language bias per asset — bullish, bearish, or neutral — for both day trades and swing positions."
+  },
+  "proof": {
+    "eyebrow": "BUILT FOR ACTIVE TRADERS",
+    "title": "Designed around how traders in Iraq and the wider region actually work",
+    "stat1_value": "24/7", "stat1_label": "Markets never sleep, neither does the feed",
+    "stat2_value": "EN / AR", "stat2_label": "Fully bilingual, right-to-left native",
+    "stat3_value": "4+", "stat3_label": "Asset classes tracked at launch — more coming"
+  },
+  "pricing": {
+    "eyebrow": "PRICING",
+    "title": "Simple access. No hidden signal-service upsells.",
+    "plan_name": "Fiper Alpha — Premium",
+    "plan_price": "Early access",
+    "plan_note": "Pricing finalized at launch — join the waitlist for founder rates",
+    "features": ["Real-time AI-scored news feed", "Daily bias per asset — day & swing", "Full economic calendar with context", "Bilingual EN/AR dashboard"],
+    "cta": "Request Early Access"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
+    "q1": "Is this a signal service that tells me what to buy?",
+    "a1": "No. Fiper Alpha explains what's moving the market and why — the trade decision is always yours. Think of it as a research analyst, not an autopilot.",
+    "q2": "Do I need any economics or finance background?",
+    "a2": "No. Every insight is written in plain language first, with the underlying data available if you want to dig deeper.",
+    "q3": "Which assets are covered?",
+    "a3": "We're launching with major indices, gold, and Bitcoin, with more asset classes being added based on demand.",
+    "q4": "Is it available in Arabic?",
+    "a4": "Yes — the entire product is fully bilingual with native right-to-left support."
+  },
+  "footer": {
+    "tagline": "Market intelligence, decoded — by Fiper.",
+    "legal": "© 2026 Fiper. This is not financial advice.",
+    "links": ["Terms", "Privacy", "Disclaimer"]
+  },
+  "dashboard_link": { "label": "This is a live product preview using sample data — not investment advice." },
+  "dashboard": {
+    "eyebrow": "LIVE DASHBOARD PREVIEW",
+    "title": "Fiper Alpha Dashboard",
+    "back": "← Back to site",
+    "tickers_title": "Watchlist",
+    "bias_title": "Bias Summary",
+    "bias_col_asset": "Asset",
+    "bias_col_day": "Day bias",
+    "bias_col_swing": "Swing bias",
+    "news_title": "AI-Scored News Feed",
+    "news_refresh": "Refreshing…",
+    "calendar_title": "Economic Calendar",
+    "cal_col_time": "Time",
+    "cal_col_country": "Region",
+    "cal_col_event": "Event",
+    "cal_col_importance": "Importance",
+    "cal_col_forecast": "Forecast",
+    "cal_col_prior": "Prior",
+    "importance_high": "High",
+    "importance_medium": "Medium",
+    "importance_low": "Low"
+  }
+}

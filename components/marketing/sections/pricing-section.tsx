@@ -1,0 +1,9 @@
+"use client";
+import { useState } from "react";
+import Link from "next/link";
+import type { MarketingDictionary } from "@/lib/marketing/dictionaries";
+
+export function PricingSection({ copy }: { copy: MarketingDictionary }) {
+  const [annual, setAnnual] = useState(true);
+  return <section className="phase-section cinematic-pricing" id="pricing" aria-labelledby="pricing-title"><div className="phase-shell"><header className="phase-heading phase-heading-centered"><p className="phase-eyebrow">{copy.pricing.eyebrow}</p><h2 id="pricing-title">{copy.pricing.title}</h2><p>{copy.pricing.body}</p><div className="billing-toggle" role="group" aria-label={copy.pricing.title}><button aria-pressed={!annual} onClick={() => setAnnual(false)}>{copy.pricing.monthly}</button><button aria-pressed={annual} onClick={() => setAnnual(true)}>{copy.pricing.annual}<small>{copy.pricing.save}</small></button></div></header><div className="pricing-spectrum">{copy.pricing.plans.map(([name, monthlyPrice, description, featureString], index) => { const numeric = Number(monthlyPrice ?? 0); const price = annual && numeric ? Math.round(numeric * .8) : numeric; const features = featureString ?? ""; return <article className={index === 1 ? "is-featured" : ""} key={name}><div className="plan-topline"><span>0{index + 1}</span>{index === 0 ? <b>{copy.pricing.current}</b> : index === 1 ? <b>{copy.pricing.popular}</b> : null}</div><h3>{name}</h3><p>{description}</p><div className="plan-price"><strong>{price}</strong><span>USD {copy.pricing.perMonth}</span></div>{annual && numeric ? <small>{copy.pricing.billedYearly}</small> : <small>&nbsp;</small>}<ul>{features.split("|").map((feature) => <li key={feature}><span aria-hidden="true">+</span>{feature}</li>)}</ul><Link className={index === 1 ? "btn btn-primary" : "btn btn-secondary"} href={index === 0 ? "/dashboard" : "#final-cta"}>{index === 0 ? copy.pricing.choose : copy.pricing.join}</Link></article>; })}</div></div></section>;
+}

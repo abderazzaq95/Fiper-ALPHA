@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiper Alpha — Market Intelligence, Decoded</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f2b544'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%230a0a0a'%3E%CE%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="demo-banner" data-i18n="dashboard_link.label">This is a live product preview using sample data — not investment advice.</div>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand"><span class="mark">α</span> Fiper Alpha</div>
+    <div class="nav-links">
+      <a href="#news" data-i18n="nav.features">Features</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="dashboard.html" data-i18n="nav.dashboard">Live Dashboard</a>
+    </div>
+    <div class="nav-actions">
+      <div class="lang-toggle">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ar">ع</button>
+      </div>
+      <a class="btn btn-primary" href="#pricing" data-i18n="nav.cta">Get Early Access</a>
+    </div>
+  </div>
+</nav>
+
+<div class="ticker-band">
+  <div class="fade-l"></div><div class="fade-r"></div>
+  <div class="ticker-track" id="ticker-track"></div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow reveal" style="animation-delay:.05s" data-i18n="hero.eyebrow">FIPER ALPHA / MARKET INTELLIGENCE</div>
+    <h1 class="reveal" style="animation-delay:.15s">
+      <span data-i18n="hero.title_1">The tape doesn't</span><br>
+      <em data-i18n="hero.title_2">explain itself.</em><br>
+      <span data-i18n="hero.title_3">We do.</span>
+    </h1>
+    <p class="subtitle reveal" style="animation-delay:.3s" data-i18n="hero.subtitle">
+      Fiper Alpha reads the news, the flows, and the calendar before the candle moves — and tells you what it means in plain language. No economics degree required.
+    </p>
+    <div class="hero-actions reveal" style="animation-delay:.42s">
+      <a class="btn btn-primary" href="#pricing" data-i18n="hero.cta_primary">Get Early Access</a>
+      <a class="btn btn-ghost" href="dashboard.html" data-i18n="hero.cta_secondary">See the live dashboard</a>
+    </div>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="problem.eyebrow">THE PROBLEM</div>
+      <h2 data-i18n="problem.title">Raw data isn't an edge.</h2>
+    </div>
+    <div class="compare">
+      <div class="compare-card before">
+        <div class="compare-label" data-i18n="problem.before_label">WITHOUT FIPER ALPHA</div>
+        <ul id="before-list"></ul>
+      </div>
+      <div class="compare-card after">
+        <div class="compare-label" data-i18n="problem.after_label">WITH FIPER ALPHA</div>
+        <ul id="after-list"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="news.eyebrow">LIVE, SCORED, EXPLAINED</div>
+      <h2 data-i18n="news.title">Every headline, translated into a trade bias</h2>
+      <p style="color:var(--ink-dim); margin-top:14px;" data-i18n="news.subtitle">Fiper Alpha's engine reads incoming news the moment it lands and scores it for impact, sentiment, and directional bias — in one sentence a human can actually use.</p>
+    </div>
+    <div class="news-grid" id="news-grid">
+      <p style="color:var(--ink-faint); font-family:var(--font-mono); font-size:.85rem;" data-i18n="news.loading">Loading live sample headlines…</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="how.eyebrow">HOW IT WORKS</div>
+      <h2 data-i18n="how.title">From raw noise to a clean call — in three steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3 data-i18n="how.step1_title">01 / Ingest</h3><p data-i18n="how.step1_body">We pull in market-moving headlines, macro releases, and price action across your watchlist, continuously.</p></div>
+      <div class="step"><h3 data-i18n="how.step2_title">02 / Interpret</h3><p data-i18n="how.step2_body">Our AI engine weighs each event against current positioning and historical reaction patterns — no keyword matching, actual reasoning.</p></div>
+      <div class="step"><h3 data-i18n="how.step3_title">03 / Instruct</h3><p data-i18n="how.step3_body">You get a plain-language bias per asset — bullish, bearish, or neutral — for both day trades and swing positions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="proof.eyebrow">BUILT FOR ACTIVE TRADERS</div>
+      <h2 data-i18n="proof.title">Designed around how traders in Iraq and the wider region actually work</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="value" data-i18n="proof.stat1_value">24/7</div><div class="label" data-i18n="proof.stat1_label">Markets never sleep, neither does the feed</div></div>
+      <div class="stat"><div class="value" data-i18n="proof.stat2_value">EN / AR</div><div class="label" data-i18n="proof.stat2_label">Fully bilingual, right-to-left native</div></div>
+      <div class="stat"><div class="value" data-i18n="proof.stat3_value">4+</div><div class="label" data-i18n="proof.stat3_label">Asset classes tracked at launch — more coming</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="pricing.eyebrow">PRICING</div>
+      <h2 data-i18n="pricing.title">Simple access. No hidden signal-service upsells.</h2>
+    </div>
+    <div class="price-card">
+      <div class="price-name" data-i18n="pricing.plan_name">FIPER ALPHA — PREMIUM</div>
+      <div class="price-value" data-i18n="pricing.plan_price">Early access</div>
+      <div class="price-note" data-i18n="pricing.plan_note">Pricing finalized at launch — join the waitlist for founder rates</div>
+      <ul id="pricing-features"></ul>
+      <a class="btn btn-primary" href="#" data-i18n="pricing.cta">Request Early Access</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="faq.eyebrow">FAQ</div>
+      <h2 data-i18n="faq.title">Questions, answered</h2>
+    </div>
+    <div>
+      <div class="faq-item"><div class="faq-q" data-i18n="faq.q1"></div><div class="faq-a" data-i18n="faq.a1"></div></div>
+      <div class="faq-item"><div class="faq-q" data-i18n="faq.q2"></div><div class="faq-a" data-i18n="faq.a2"></div></div>
+      <div class="faq-item"><div class="faq-q" data-i18n="faq.q3"></div><div class="faq-a" data-i18n="faq.a3"></div></div>
+      <div class="faq-item"><div class="faq-q" data-i18n="faq.q4"></div><div class="faq-a" data-i18n="faq.a4"></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="brand"><span class="mark">α</span> Fiper Alpha</div>
+      <div class="footer-links" id="footer-links"></div>
+    </div>
+    <div class="legal" data-i18n="footer.legal">© 2026 Fiper. This is not financial advice.</div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

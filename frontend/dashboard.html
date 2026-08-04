@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fiper Alpha — Live Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f2b544'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%230a0a0a'%3E%CE%B1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="demo-banner" data-i18n="dashboard_link.label">This is a live product preview using sample data — not investment advice.</div>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand"><span class="mark">α</span> Fiper Alpha</div>
+    <div class="nav-actions" style="margin-inline-start:auto; margin-inline-end:20px;">
+      <a class="back-link" href="index.html" data-i18n="dashboard.back">← Back to site</a>
+    </div>
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ar">ع</button>
+    </div>
+  </div>
+</nav>
+
+<header class="dash-header">
+  <div class="wrap">
+    <div class="top-row">
+      <div class="eyebrow" data-i18n="dashboard.eyebrow">LIVE DASHBOARD PREVIEW</div>
+    </div>
+    <h1 data-i18n="dashboard.title">Fiper Alpha Dashboard</h1>
+  </div>
+</header>
+
+<section class="dash-section">
+  <div class="wrap">
+    <h2 data-i18n="dashboard.tickers_title">Watchlist</h2>
+    <div class="ticker-cards" id="ticker-cards"></div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="wrap">
+    <h2 data-i18n="dashboard.bias_title">Bias Summary</h2>
+    <div class="card-panel">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th data-i18n="dashboard.bias_col_asset">Asset</th>
+            <th data-i18n="dashboard.bias_col_day">Day bias</th>
+            <th data-i18n="dashboard.bias_col_swing">Swing bias</th>
+          </tr>
+        </thead>
+        <tbody id="bias-body"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="wrap">
+    <h2 data-i18n="dashboard.news_title">AI-Scored News Feed</h2>
+    <div class="news-grid" id="dash-news-grid"></div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="wrap">
+    <h2 data-i18n="dashboard.calendar_title">Economic Calendar</h2>
+    <div class="card-panel">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th data-i18n="dashboard.cal_col_time">Time</th>
+            <th data-i18n="dashboard.cal_col_country">Region</th>
+            <th data-i18n="dashboard.cal_col_event">Event</th>
+            <th data-i18n="dashboard.cal_col_importance">Importance</th>
+            <th data-i18n="dashboard.cal_col_forecast">Forecast</th>
+            <th data-i18n="dashboard.cal_col_prior">Prior</th>
+          </tr>
+        </thead>
+        <tbody id="calendar-body"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="legal" data-i18n="footer.legal">© 2026 Fiper. This is not financial advice.</div>
+  </div>
+</footer>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
