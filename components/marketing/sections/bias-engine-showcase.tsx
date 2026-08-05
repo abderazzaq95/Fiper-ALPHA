@@ -22,7 +22,7 @@ export function BiasEngineShowcase({ copy, markets }: { copy: MarketingDictionar
           <div className="bias-console-grid" role="tabpanel">
             <article className="bias-thesis">
               <div className="bias-gauge" style={{ "--confidence": `${active.confidence * 3.6}deg` } as React.CSSProperties}>
-                <div><strong>{active.confidence}</strong><span>{copy.shared.confidence}</span></div>
+                <div><strong className="count-up" data-count={active.confidence}>{active.confidence}</strong><span>{copy.shared.confidence}</span></div>
               </div>
               <span className="node-label">{copy.bias.thesis}</span>
               <h3>{active.item.label}</h3>
@@ -36,7 +36,7 @@ export function BiasEngineShowcase({ copy, markets }: { copy: MarketingDictionar
             </div>
             <article className="scenario-map">
               <h3>{copy.bias.scenarios}</h3>
-              {active.scenarios.map((scenario) => <div className={`scenario-row ${scenario.tone}`} key={scenario.label}><div><strong>{scenario.label}</strong><span>{scenario.copy}</span></div><b>{scenario.probability}%</b><i style={{ "--probability": `${scenario.probability}%` } as React.CSSProperties} /></div>)}
+              {active.scenarios.map((scenario) => <div className={`scenario-row ${scenario.tone}`} key={scenario.label}><div><strong>{scenario.label}</strong><span>{scenario.copy}</span></div><b className="count-up" data-count={scenario.probability} data-suffix="%">{scenario.probability}%</b><i style={{ "--probability": `${scenario.probability}%` } as React.CSSProperties} /></div>)}
               <footer><span>{copy.bias.invalidation}</span><strong>{active.invalidation}</strong></footer>
             </article>
           </div>

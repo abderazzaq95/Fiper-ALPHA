@@ -119,7 +119,7 @@ export function HeroRenderer({
     <section
       ref={sectionRef}
       id="cinematic-hero"
-      className={`cinematic-hero mode-${effectiveMode}`}
+      className={`cinematic-hero mode-${effectiveMode} phase-${activePhase + 1}`} data-phase={activePhase + 1}
       style={heroStyle}
       aria-labelledby="cinematic-title"
     >
@@ -147,6 +147,15 @@ export function HeroRenderer({
           )}
           <div className="cinematic-vignette" aria-hidden="true" />
           <div className="cinematic-scan" aria-hidden="true" />
+          <div className="fiper-signature" aria-hidden="true">
+            <span className="fiper-signature-axis axis-x" />
+            <span className="fiper-signature-axis axis-y" />
+            <span className="fiper-signature-ring ring-a" />
+            <span className="fiper-signature-ring ring-b" />
+            <span className="fiper-signature-ring ring-c" />
+            <span className="fiper-signature-mark"><i /><i /><i /><b>&alpha;</b></span>
+            <small>FIPER / ALPHA</small>
+          </div>
         </div>
 
         <CinematicLoader visible={!isReady} label={copy.loader} />
